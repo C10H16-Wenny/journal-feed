@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11468-6"
+    },
+    {
+      "title": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11472-w"
+    },
+    {
+      "title": "Biologists are learning to love quantum computers. Here’s why",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03882-7"
+    },
+    {
+      "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03883-6"
+    },
+    {
+      "title": "Fisheries are smarter — but will they be sustainable?",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03886-3"
+    },
+    {
+      "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03898-z"
+    },
+    {
+      "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03889-0"
+    },
+    {
+      "title": "Publisher Correction: Type 2 immune history trains lung macrophages for viral disease tolerance",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11319-4"
+    },
+    {
+      "title": "The history of peer review is messy and modern",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03884-5"
+    },
+    {
+      "title": "Science spies: researchers have long been at the centre of espionage",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03771-z"
+    },
+    {
       "title": "The haunting loveliness of boglands: Books in brief",
       "journal": "Nature",
       "date": "",
@@ -31,6 +91,12 @@
       "url": "https://www.nature.com/articles/s41586-026-11411-9"
     },
     {
+      "title": "Daily briefing: Rumours fly that AI has cracked Internet encryption",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03904-4"
+    },
+    {
       "title": "Want your research cited in patents? Publishing open access increases your chances",
       "journal": "Nature",
       "date": "",
@@ -53,72 +119,6 @@
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/s41586-026-11475-7"
-    },
-    {
-      "title": "Chromosome ‘glue’ could boost fertility by stabilizing ageing eggs",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03874-7"
-    },
-    {
-      "title": "Navigating grief in academia: ways to find balance",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-02752-6"
-    },
-    {
-      "title": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03875-6"
-    },
-    {
-      "title": "Orangutans face bleak future after Indonesia’s devastating wildfires",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03828-z"
-    },
-    {
-      "title": "Daily briefing: A guide to the Riemann hypothesis",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03894-3"
-    },
-    {
-      "title": "The leading cities in the world for high-quality research in 2025",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03468-3"
-    },
-    {
-      "title": "Dual proofs of legendary Riemann hypothesis stun mathematicians",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03853-y"
-    },
-    {
-      "title": "An in situ redox-converted molecule for all-perovskite tandem solar cells",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41586-026-11465-9"
-    },
-    {
-      "title": "How Singapore has turned a nation into a smart-city testing ground",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03472-7"
-    },
-    {
-      "title": "How arteries keep their shape in the face of overgrowth-inducing mutations",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03491-4"
-    },
-    {
-      "title": "What is the Riemann hypothesis? A guide to the famed conjecture that rules prime numbers",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03854-x"
     },
     {
       "title": "A pincer attack to take down cancer",
@@ -361,6 +361,18 @@
       "url": "https://www.science.org/doi/abs/10.1126/science.aek0041?af=R"
     },
     {
+      "title": "A sticky situation inside the lysosome",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02129-x"
+    },
+    {
+      "title": "MultiChat infers spatially resolved cell–cell communication from multiomics data",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02127-z"
+    },
+    {
       "title": "Author Correction: Leptin-receptor-expressing bone marrow stromal cells are myofibroblasts in primary myelofibrosis",
       "journal": "Nature Cell Biology",
       "date": "",
@@ -395,18 +407,6 @@
       "journal": "Nature Cell Biology",
       "date": "",
       "url": "https://www.nature.com/articles/s41556-026-02141-1"
-    },
-    {
-      "title": "Tissue stiffening induces histone serotonylation and primes migratory cell states in vivo",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02117-1"
-    },
-    {
-      "title": "Author Correction: Scale-invariant patterning by size-dependent inhibition of Nodal signalling",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02158-6"
     },
     {
       "title": "VAPA connects contact sites to surfactant homeostasis",
