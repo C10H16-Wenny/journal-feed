@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11528-x"
+    },
+    {
+      "title": "How humpback whales beat the heat in tropical waters",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03995-z"
+    },
+    {
+      "title": "Briefing Chat: Live from the world’s biggest AI conference",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04071-2"
+    },
+    {
+      "title": "Surge in delayed grant renewals at NIH linked to political screening",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04062-3"
+    },
+    {
+      "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03914-2"
+    },
+    {
+      "title": "The last famous astronaut",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03530-0"
+    },
+    {
+      "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04061-4"
+    },
+    {
+      "title": "Tracking microplastics in wild ecosystems",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03691-y"
+    },
+    {
       "title": "The maggot makes the Malbec",
       "journal": "Nature",
       "date": "",
@@ -71,54 +119,6 @@
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/s41586-026-11529-w"
-    },
-    {
-      "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04029-4"
-    },
-    {
-      "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03962-8"
-    },
-    {
-      "title": "China is the global leader in clinical trials — and it’s changing what drugs get made",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03918-y"
-    },
-    {
-      "title": "Humanoid robots have achieved a surgical first — what comes next?",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03786-6"
-    },
-    {
-      "title": "Ancient DNA traces the origins of European dog breeds",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03619-6"
-    },
-    {
-      "title": "These are the top wild creatures living in people’s homes",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03996-y"
-    },
-    {
-      "title": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03956-6"
-    },
-    {
-      "title": "Daily briefing: How much water does AI really consume?",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04049-0"
     },
     {
       "title": "The Picasso principle for AI-assisted science",
@@ -361,6 +361,12 @@
       "url": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R"
     },
     {
+      "title": "Alveolar epithelium propagates mechanical signals that control homeostasis of the gas-exchange niche",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02149-7"
+    },
+    {
       "title": "Marta Shahbazi (1985–2026)",
       "journal": "Nature Cell Biology",
       "date": "",
@@ -401,12 +407,6 @@
       "journal": "Nature Cell Biology",
       "date": "",
       "url": "https://www.nature.com/articles/s41556-026-02151-z"
-    },
-    {
-      "title": "Author Correction: HER2 recruits AKT1 to disrupt STING signalling and suppress antiviral defence and antitumour immunity",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02185-3"
     },
     {
       "title": "RNA methylation sustains inflammatory macrophage states in sepsis",
@@ -727,6 +727,42 @@
       "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00786-0?rss=yes"
     },
     {
+      "title": "Selenoprotein W promotes Rac1-mTOR–dependent cyclooxygenase-1 expression in macrophages during resolution of inflammation",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.adw8641?af=R"
+    },
+    {
+      "title": "Regulation of plasma membrane tension through hydrostatic pressure and actin protrusion forces",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.adx9258?af=R"
+    },
+    {
+      "title": "Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeb7781?af=R"
+    },
+    {
+      "title": "A stable coin-sized helicopter design with sufficient lift for autonomy",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aed1031?af=R"
+    },
+    {
+      "title": "Neo-interaction of mutant KRAS with Janus kinase 1",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aed7152?af=R"
+    },
+    {
+      "title": "Turbulence weakens aerosol-size effects on cloud droplet size distribution and optical properties",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aee9858?af=R"
+    },
+    {
       "title": "Chemical diversity promotes ecosystem function in freshwater ecosystems",
       "journal": "Science Advances",
       "date": "",
@@ -737,6 +773,12 @@
       "journal": "Science Advances",
       "date": "",
       "url": "https://www.science.org/doi/abs/10.1126/sciadv.aef5465?af=R"
+    },
+    {
+      "title": "Converting coherence into work with a cyclic quantum engine",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aef9880?af=R"
     },
     {
       "title": "Context-dependent motor choice feedback underlying decision-related signals in sensory cortices",
@@ -751,6 +793,30 @@
       "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg2831?af=R"
     },
     {
+      "title": "Physical context shapes morphogen patterning in human neuroepithelial organoids",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg4680?af=R"
+    },
+    {
+      "title": "Evidence for natural selection shaping the evolution of collective behavior among global Caenorhabditis elegans populations",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg7656?af=R"
+    },
+    {
+      "title": "Intensified intramonthly-scale thermal volatility in lakes",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg7799?af=R"
+    },
+    {
+      "title": "A data-driven framework for rethinking global biodiversity hotspots",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg8389?af=R"
+    },
+    {
       "title": "Enhanced light-matter coupling and nonlinearities of moiré excitons from a bound state in the continuum",
       "journal": "Science Advances",
       "date": "",
@@ -763,6 +829,12 @@
       "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh2302?af=R"
     },
     {
+      "title": "Wearable-informed generative digital avatars predict task-conditioned post-stroke locomotion",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh3739?af=R"
+    },
+    {
       "title": "An evolutionarily conserved genetic program patterns root ground tissue across angiosperms",
       "journal": "Science Advances",
       "date": "",
@@ -773,78 +845,6 @@
       "journal": "Science Advances",
       "date": "",
       "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh5764?af=R"
-    },
-    {
-      "title": "Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6518?af=R"
-    },
-    {
-      "title": "A chemical landscape of fear shapes genotype-specific diel vertical migration in Daphnia",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh9906?af=R"
-    },
-    {
-      "title": "LHb epoxyeicosatrienoic acid deficiency links plasma lipids to microglial-driven negative affect in alcohol withdrawal",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei2597?af=R"
-    },
-    {
-      "title": "NINJ1 mediates lysis of Mycobacterium tuberculosis–infected human macrophages",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei8773?af=R"
-    },
-    {
-      "title": "Millisecond rescue of transient metastable ozone in alkaline water oxidation",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei9281?af=R"
-    },
-    {
-      "title": "Mechanics-tailored optical fiber knots enable cross-talk–suppressed intelligent tactile interfaces",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej0055?af=R"
-    },
-    {
-      "title": "Direct evidence for ochre-assisted hide processing by northern Neanderthals",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej0132?af=R"
-    },
-    {
-      "title": "Hydrogen-bond configurational entropy modulation enables kinetic–thermodynamic synergy for low-temperature aqueous K-ion batteries",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej0320?af=R"
-    },
-    {
-      "title": "Extracellular fluid viscosity regulates cancer cell invasion via KCC4-dependent signaling",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej1667?af=R"
-    },
-    {
-      "title": "Clinically compatible piezoelectric gauze for self-powered active wound healing",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej3957?af=R"
-    },
-    {
-      "title": "Faces and bodies are increasingly integrated along the visual hierarchy in humans and deep neural networks",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej4230?af=R"
-    },
-    {
-      "title": "A two-year 3D prediction of ENSO using physically constrained deep learning with climate-mode interactions",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aej4669?af=R"
     }
   ]
 }
