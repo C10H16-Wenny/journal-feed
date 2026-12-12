@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "title": "US lawmakers block controversial White House science overhaul",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04068-x"
+    },
+    {
       "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
       "journal": "Nature",
       "date": "",
@@ -113,12 +119,6 @@
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-04042-7"
-    },
-    {
-      "title": "Author Correction: Food systems transformation would reshape global agriculture",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41586-026-11529-w"
     },
     {
       "title": "The Picasso principle for AI-assisted science",
