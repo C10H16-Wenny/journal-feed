@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11527-y"
+    },
+    {
+      "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11517-0"
+    },
+    {
+      "title": "Is mathematics solved? How AI took over a field in four years",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04090-z"
+    },
+    {
+      "title": "How the G20 can support disaster resilience",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04039-2"
+    },
+    {
+      "title": "The best science images of 2026 — <i>Nature</i>’s picks",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03984-2"
+    },
+    {
+      "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04079-8"
+    },
+    {
+      "title": "Eat, shoot or leave: how should we handle invasive species?",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04037-4"
+    },
+    {
+      "title": "‘Unplug’ — the best way to resist the rise of the artificial state",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04038-3"
+    },
+    {
+      "title": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04033-8"
+    },
+    {
+      "title": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03458-5"
+    },
+    {
       "title": "US lawmakers block controversial White House science overhaul",
       "journal": "Nature",
       "date": "",
@@ -59,66 +119,6 @@
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-03991-3"
-    },
-    {
-      "title": "How to spot a sham scientific society — and protect your reputation",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03758-w"
-    },
-    {
-      "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04034-7"
-    },
-    {
-      "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04041-8"
-    },
-    {
-      "title": "What’s a Nobel prize really worth?",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03850-1"
-    },
-    {
-      "title": "Know your Santa Claws from your ski jumps? Take <i>Nature</i>’s festive science quiz",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03855-w"
-    },
-    {
-      "title": "AI researchers’ big fear: being responsible for a technology they do not control",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04063-2"
-    },
-    {
-      "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41586-026-11471-x"
-    },
-    {
-      "title": "Brains co-opted by cancer can unleash damage across the body",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04009-8"
-    },
-    {
-      "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04030-x"
-    },
-    {
-      "title": "New AlphaFold model maps hidden chemical signals in cells",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04042-7"
     },
     {
       "title": "The Picasso principle for AI-assisted science",
@@ -361,6 +361,30 @@
       "url": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R"
     },
     {
+      "title": "Author Correction: Migrasome formation is mediated by assembly of micron-scale tetraspanin macrodomains",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02160-y"
+    },
+    {
+      "title": "Author Correction: Recognition of RNA <i>N</i><sup>6</sup>-methyladenosine by IGF2BP proteins enhances mRNA stability and translation",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02173-7"
+    },
+    {
+      "title": "Author Correction: Segmental specification of the human female fetal reproductive tract revealed by spatiotemporal dynamics",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02171-9"
+    },
+    {
+      "title": "Author Correction: SLC2A1<sup>+</sup> tumour-associated macrophages spatially control CD8<sup>+</sup> T cell function and drive resistance to immunotherapy in non-small-cell lung cancer",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02186-2"
+    },
+    {
       "title": "Alveolar epithelium propagates mechanical signals that control homeostasis of the gas-exchange niche",
       "journal": "Nature Cell Biology",
       "date": "",
@@ -383,30 +407,6 @@
       "journal": "Nature Cell Biology",
       "date": "",
       "url": "https://www.nature.com/articles/s41556-026-02081-w"
-    },
-    {
-      "title": "Spatiotemporal transcriptomic atlas of human embryos from gastrulation to early organogenesis",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02128-y"
-    },
-    {
-      "title": "Author Correction: Mechanical force application to the nucleus regulates nucleocytoplasmic transport",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02189-z"
-    },
-    {
-      "title": "Author Correction: SNORD113–114 cluster maintains haematopoietic stem cell self-renewal via orchestrating the translation machinery",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02170-w"
-    },
-    {
-      "title": "Emerging roles and regulation of RNA granules in inter-organelle contact sites",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02151-z"
     },
     {
       "title": "RNA methylation sustains inflammatory macrophage states in sepsis",
@@ -481,7 +481,7 @@
       "url": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00404-1?rss=yes"
     },
     {
-      "title": "XR1 promotes PCSK9 to restrain cancer-associated fibroblast lipid metabolism and CD8+ T cell immunity in pancreatic ductal adenocarcinoma",
+      "title": "FXR1 promotes PCSK9 to restrain cancer-associated fibroblast lipid metabolism and CD8+ T cell immunity in pancreatic ductal adenocarcinoma",
       "journal": "Developmental Cell",
       "date": "",
       "url": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00438-7?rss=yes"
