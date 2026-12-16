@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl<sub>3</sub>",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11526-z"
+    },
+    {
+      "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04137-1"
+    },
+    {
+      "title": "Tyres on the road going round and round darken distant ice and snow",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04076-x"
+    },
+    {
+      "title": "Why we need a science of selection",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04043-6"
+    },
+    {
+      "title": "The UN loses a science-focused leader at a time of peril",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03982-4"
+    },
+    {
+      "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04044-5"
+    },
+    {
+      "title": "How the oil crisis is reshaping the electric-vehicle transition",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04032-9"
+    },
+    {
+      "title": "The UN is in turmoil — here’s how that could harm science",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04035-6"
+    },
+    {
+      "title": "The moon’s errant thief",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04052-5"
+    },
+    {
       "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
       "journal": "Nature",
       "date": "",
@@ -65,60 +119,6 @@
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-03979-z"
-    },
-    {
-      "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41586-026-11527-y"
-    },
-    {
-      "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41586-026-11517-0"
-    },
-    {
-      "title": "Is mathematics solved? How AI took over a field in four years",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04090-z"
-    },
-    {
-      "title": "How the G20 can support disaster resilience",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04039-2"
-    },
-    {
-      "title": "The best science images of 2026 — <i>Nature</i>’s picks",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03984-2"
-    },
-    {
-      "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04079-8"
-    },
-    {
-      "title": "Eat, shoot or leave: how should we handle invasive species?",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04037-4"
-    },
-    {
-      "title": "Daily briefing: What we learnt at the biggest AI conference in the world",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04108-6"
-    },
-    {
-      "title": "‘Unplug’ — the best way to resist the rise of the artificial state",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04038-3"
     },
     {
       "title": "The Picasso principle for AI-assisted science",
@@ -361,6 +361,12 @@
       "url": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R"
     },
     {
+      "title": "ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02150-0"
+    },
+    {
       "title": "Author Correction: LIMIT is an immunogenic lncRNA in cancer immunity and immunotherapy",
       "journal": "Nature Cell Biology",
       "date": "",
@@ -401,12 +407,6 @@
       "journal": "Nature Cell Biology",
       "date": "",
       "url": "https://www.nature.com/articles/s41556-026-02149-7"
-    },
-    {
-      "title": "Marta Shahbazi (1985–2026)",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02190-6"
     },
     {
       "title": "RNA methylation sustains inflammatory macrophage states in sepsis",
