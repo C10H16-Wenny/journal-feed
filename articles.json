@@ -1,10 +1,64 @@
 {
   "items": [
     {
+      "title": "Magical leaves and dug-up poetry: Books in brief",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04046-3"
+    },
+    {
+      "title": "The nostalgia trap",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04091-y"
+    },
+    {
+      "title": "Developing your grant-proposal playbook",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03778-6"
+    },
+    {
+      "title": "Five AI discoveries from the world’s biggest machine-learning conference",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04106-8"
+    },
+    {
       "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-04072-1"
+    },
+    {
+      "title": "Naked mole rats can breathe through their skin",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04132-6"
+    },
+    {
+      "title": "Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04168-8"
+    },
+    {
+      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04022-x"
+    },
+    {
+      "title": "What does Jason Arday’s death mean for sociology?",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03873-8"
+    },
+    {
+      "title": "Scientists vow to protect academic freedom after far-right win in Germany",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04053-4"
     },
     {
       "title": "Science in 2027: the discoveries to watch for in the coming year",
@@ -19,10 +73,34 @@
       "url": "https://www.nature.com/articles/d41586-026-04134-4"
     },
     {
+      "title": "This Moon rock could be long-sought piece of lunar mantle",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04158-w"
+    },
+    {
       "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-03860-z"
+    },
+    {
+      "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y"
+    },
+    {
+      "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11536-x"
+    },
+    {
+      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04116-6"
     },
     {
       "title": "Light from a lonely planet hints at a trio of exomoons",
@@ -41,84 +119,6 @@
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-04137-1"
-    },
-    {
-      "title": "Tyres on the road going round and round darken distant ice and snow",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04076-x"
-    },
-    {
-      "title": "How 3D printing could reduce humanity’s ‘material footprint’",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03981-5"
-    },
-    {
-      "title": "Why we need a science of selection",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04043-6"
-    },
-    {
-      "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03861-y"
-    },
-    {
-      "title": "The <i>Nature Podcast </i>festive spectacular 2026",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04138-0"
-    },
-    {
-      "title": "Superconductors achieve temperature milestone after decades",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04102-y"
-    },
-    {
-      "title": "Electron ‘ripples’ used to image altermagnetism",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03687-8"
-    },
-    {
-      "title": "Old blood stem cells act young again after a course of a natural peptide",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04074-z"
-    },
-    {
-      "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03701-z"
-    },
-    {
-      "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03857-8"
-    },
-    {
-      "title": "The UN loses a science-focused leader at a time of peril",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03982-4"
-    },
-    {
-      "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04044-5"
-    },
-    {
-      "title": "How the oil crisis is reshaping the electric-vehicle transition",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04032-9"
     },
     {
       "title": "The Picasso principle for AI-assisted science",
@@ -241,124 +241,124 @@
       "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01119-0?rss=yes"
     },
     {
-      "title": "Simulation theory goes to space",
+      "title": "Rise of the AI zombies",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aem6133?af=R"
     },
     {
-      "title": "Animating Earth",
+      "title": "Non-Landau quasiparticles in strain-tuned Sr2RuO4",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.adx4103?af=R"
     },
     {
-      "title": "A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
+      "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.adz5646?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R"
     },
     {
-      "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aec6639?af=R"
     },
     {
-      "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+      "title": "Eating battery noodles for in-body power",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aec8672?af=R"
     },
     {
-      "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+      "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee0783?af=R"
     },
     {
-      "title": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+      "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee6948?af=R"
     },
     {
-      "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+      "title": "mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef0738?af=R"
     },
     {
-      "title": "CO2-driven chemical recycling of dynamic polymers",
+      "title": "Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef6278?af=R"
     },
     {
-      "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+      "title": "Supramolecular plastics from carbon dioxide",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R"
     },
     {
-      "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej0732?af=R"
     },
     {
-      "title": "Androgen deprivation induces prostate epithelial ferroptosis",
+      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej8867?af=R"
     },
     {
-      "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+      "title": "Phase locking nuclear spins in silicon with spin-orbit coupling",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aek1747?af=R"
     },
     {
-      "title": "Geometric-phase resonators",
+      "title": "High-specific-power lead-free nonlinear pyroelectric generator",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aek3450?af=R"
     },
     {
-      "title": "Meta–decision-making in hierarchical planning",
+      "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.adz3871?af=R"
     },
     {
-      "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
+      "title": "A stalled 100,000-year-old human expansion wave out of Africa",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R"
-    },
-    {
-      "title": "Petroseismic evidence for eruptible magma underneath Toba",
-      "journal": "Science",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R"
-    },
-    {
-      "title": "Ancient evolution of human pathogens",
-      "journal": "Science",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aea1196?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aeg9511?af=R"
     },
     {
       "title": "In Other Journals",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0513?af=R"
     },
     {
-      "title": "Without a permission slip",
+      "title": "AI’s slippery slope",
       "journal": "Science",
       "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R"
+      "url": "https://www.science.org/doi/abs/10.1126/science.aep0514?af=R"
+    },
+    {
+      "title": "A division of labor in immune tolerance to food",
+      "journal": "Science",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej6174?af=R"
+    },
+    {
+      "title": "Edible batteries replenish an implant",
+      "journal": "Science",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aen4267?af=R"
     },
     {
       "title": "Author Correction: PINK1/Parkin-mediated mitophagy is dependent on VDAC1 and p62/SQSTM1",
@@ -589,12 +589,6 @@
       "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2634456123?af=R"
     },
     {
-      "title": "Bottom–up and generative computations uniquely explain neural responses across distinct social brain regions",
-      "journal": "PNAS",
-      "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R"
-    },
-    {
       "title": "Structural basis of multimodal adsorption and infection initiation by Vibrio phage Peru-2",
       "journal": "PNAS",
       "date": "",
@@ -613,118 +607,130 @@
       "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2611407123?af=R"
     },
     {
-      "title": "Redefining the rules of engagement between chromatin and genetic variation",
-      "journal": "Molecular Cell",
+      "title": "Systematic evaluation of nation-state propaganda in LLM outputs",
+      "journal": "PNAS",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00787-2?rss=yes"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2617315123?af=R"
     },
     {
-      "title": "The elephant in the dark: Is RNA polymerase II limiting for transcription?",
+      "title": "RBM33 reshapes leukemic chromatin through enhancer RNA demethylation",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00785-9?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00828-2?rss=yes"
     },
     {
-      "title": "Repairing circles: MMEJ sustains ecDNA in cancer",
+      "title": "Beyond splicing: An antisense twist in SMA therapy",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00781-1?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00821-X?rss=yes"
     },
     {
-      "title": "Elemental protection against ferroptosis",
+      "title": "Adaptamers enable convenient, on-demand gene therapy",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00794-X?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00826-9?rss=yes"
     },
     {
-      "title": "The NADHX epimerase NAXE governs PARP1-DNA retention to maintain poly(ADP-ribosyl)ation homeostasis",
+      "title": "A parallel route or a parallel inference? Mitochondrial MCT1 and cardiac lactate oxidation",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00753-7?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00820-8?rss=yes"
     },
     {
-      "title": "An epigenetic program dictates MYC amplification dynamics that promote transient, extrachromosomal, and inherited genomic events",
+      "title": "De novo proteases catch up on binding, not yet on catalysis",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00675-1?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00830-0?rss=yes"
     },
     {
-      "title": "Mechanistic insights into chromatin modulation by the “orphan” remodeler ATRX",
+      "title": "Damage prepares plants for microbial challenge",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00656-8?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00825-7?rss=yes"
     },
     {
-      "title": "Structural basis for the non-canonical nucleosome remodeling by ATRX",
+      "title": "Cell enlargement drives chromosomal instability and drug resistance in cells that evade therapy-induced senescence",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00712-4?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00795-1?rss=yes"
     },
     {
-      "title": "CDK9-catalyzed phosphorylation of METTL3 promotes RNA polymerase II pause release and drives tumorigenesis",
+      "title": "RBM33 induces leukemogenic chromatin remodeling in AML through eRNA m6A demethylation",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00782-3?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00715-X?rss=yes"
     },
     {
-      "title": "Promoter-proximal pausing enables transcriptional buffering of RNA polymerase II availability",
+      "title": "Oncogenic histone hyperacetylation drives acute myeloid leukemia through enforced transcription initiation of leukemogenic genes",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00740-9?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00756-2?rss=yes"
     },
     {
-      "title": "Hierarchical buffering of cellular RNA polymerase II pools maintains transcriptional homeostasis",
+      "title": "A sequence-encoded promoter-proximal super pause stabilizes an offline RNA polymerase II state",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00745-8?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00741-0?rss=yes"
     },
     {
-      "title": "Condensates increase the frequency of transcription",
+      "title": "Nucleosome organization defines promoter architecture but does not dictate transcriptional output",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00754-9?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00791-4?rss=yes"
     },
     {
-      "title": "An image-based CRISPR screen reveals RNA processing control of HP1α condensates",
+      "title": "FACT depletion results in a temporal cascade of chromatin disruption preceding transcriptional collapse in stem cells",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00747-1?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00790-2?rss=yes"
     },
     {
-      "title": "PARP1 hyperactivation uncouples transcription from protein expression through nuclear RNA retention",
+      "title": "An SMN2 splicing-correcting antisense oligonucleotide promotes gene looping and transcription activation",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00720-3?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00714-8?rss=yes"
     },
     {
-      "title": "Nuclear TRiC states captured in situ",
+      "title": "Rainbow Nucleus charts dynamic interactome of membrane-less organelles",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00738-0?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00788-4?rss=yes"
     },
     {
-      "title": "The C-terminal tail of the RBR E3 ligase RNF14 defines branched K6/K48 polyubiquitin specificity in ribosomal quality control",
+      "title": "Unfolded proteins drive m6A-dependent paraspeckle collapse to facilitate RNA export",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00744-6?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00793-8?rss=yes"
     },
     {
-      "title": "Dot1 triggers a conserved ribophagy signal to govern ribosome quality and longevity by methylating Rpl12",
+      "title": "Live imaging of cytosol-accessible dsRNA illuminates the dynamics of dsRNA formation and shielding during picornavirus infection",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00743-4?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00783-5?rss=yes"
     },
     {
-      "title": "Ca2+ is an intracellular danger signal promoting STING activation",
+      "title": "Biomolecular condensates compartmentalize calcium signaling via the enrichment of calcium ions",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00713-6?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00823-3?rss=yes"
     },
     {
-      "title": "RBM33 is a unique m6A RNA-binding protein that regulates ALKBH5 demethylase activity and substrate selectivity",
+      "title": "ACAD10 encodes two orphan enzymes in the ether lipid biosynthetic and salvage pathways",
       "journal": "Molecular Cell",
       "date": "",
-      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00786-0?rss=yes"
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00784-7?rss=yes"
+    },
+    {
+      "title": "A lysosomal DRAM1-GLUT1-NADPH axis coordinates glucose sensing with metabolic reprogramming",
+      "journal": "Molecular Cell",
+      "date": "",
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00742-2?rss=yes"
+    },
+    {
+      "title": "Mechanism of inhibitory neurotransmitter loading by vesicular GABA and glycine transporter VGAT",
+      "journal": "Molecular Cell",
+      "date": "",
+      "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00824-5?rss=yes"
     },
     {
       "title": "Direct imaging of enantiomer-specific orientation dynamics in unidirectionally rotating chiral molecules",
@@ -751,28 +757,22 @@
       "url": "https://www.science.org/doi/abs/10.1126/sciadv.aed7449?af=R"
     },
     {
+      "title": "Rock diversity revealed by pinpoint landing: Japan’s first lunar lander uncovers mantle-crust evolution at Mare Nectaris",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aef2247?af=R"
+    },
+    {
       "title": "Adaptive immune responses to vaccination reflect social status at first exposure in female rhesus macaques",
       "journal": "Science Advances",
       "date": "",
       "url": "https://www.science.org/doi/abs/10.1126/sciadv.aef2593?af=R"
     },
     {
-      "title": "A conserved locus coeruleus fMRI signature of brain-state transitions across sleep, anesthesia, and wakefulness",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aef8321?af=R"
-    },
-    {
       "title": "Cardiac amylase sustains glycolysis and protects the naked mole-rat heart in ischemia",
       "journal": "Science Advances",
       "date": "",
       "url": "https://www.science.org/doi/abs/10.1126/sciadv.aef8743?af=R"
-    },
-    {
-      "title": "Hierarchical community structure of the adult Drosophila connectome reveals conserved circuit archetypes",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aef8956?af=R"
     },
     {
       "title": "Metabolic connectivity gradients of the human brain",
@@ -829,12 +829,6 @@
       "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh3375?af=R"
     },
     {
-      "title": "Meat my friend? Neanderthal social complexity evidenced by differential treatment of hominin bodies and fauna at Les Pradelles (France)",
-      "journal": "Science Advances",
-      "date": "",
-      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh5455?af=R"
-    },
-    {
       "title": "Targeting CTHRC1 in tumor cells and cancer-associated fibroblasts reprograms the immune microenvironment to suppress TNBC progression",
       "journal": "Science Advances",
       "date": "",
@@ -845,6 +839,18 @@
       "journal": "Science Advances",
       "date": "",
       "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh7831?af=R"
+    },
+    {
+      "title": "Second-quantized numerical simulations of tunable entanglement in quantum high-harmonic generation",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei0095?af=R"
+    },
+    {
+      "title": "Experimental charge density of organic microcrystals revealed by 3D electron diffraction",
+      "journal": "Science Advances",
+      "date": "",
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei0433?af=R"
     }
   ]
 }
