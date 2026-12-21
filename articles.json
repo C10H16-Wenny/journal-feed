@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11555-8"
+    },
+    {
+      "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41586-026-11551-y"
+    },
+    {
+      "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04045-4"
+    },
+    {
+      "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04135-3"
+    },
+    {
       "title": "100 Years of Attenborough: a festive song by <i>Nature</i>",
       "journal": "Nature",
       "date": "",
@@ -95,30 +119,6 @@
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-04168-8"
-    },
-    {
-      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04022-x"
-    },
-    {
-      "title": "What does Jason Arday’s death mean for sociology?",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03873-8"
-    },
-    {
-      "title": "Scientists vow to protect academic freedom after far-right win in Germany",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04053-4"
-    },
-    {
-      "title": "Science in 2027: the discoveries to watch for in the coming year",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03975-3"
     },
     {
       "title": "The Picasso principle for AI-assisted science",
@@ -361,6 +361,18 @@
       "url": "https://www.science.org/doi/abs/10.1126/science.aen4267?af=R"
     },
     {
+      "title": "Author Correction: SAS-6 engineering reveals interdependence between cartwheel and microtubules in determining centriole architecture",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02184-4"
+    },
+    {
+      "title": "Non-canonical cytokinesis is driven by nematic-flow-mediated mechanical uncoupling and adhesion-based invagination",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02116-2"
+    },
+    {
       "title": "Author Correction: PINK1/Parkin-mediated mitophagy is dependent on VDAC1 and p62/SQSTM1",
       "journal": "Nature Cell Biology",
       "date": "",
@@ -395,18 +407,6 @@
       "journal": "Nature Cell Biology",
       "date": "",
       "url": "https://www.nature.com/articles/s41556-026-02173-7"
-    },
-    {
-      "title": "Author Correction: Segmental specification of the human female fetal reproductive tract revealed by spatiotemporal dynamics",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02171-9"
-    },
-    {
-      "title": "Author Correction: SLC2A1<sup>+</sup> tumour-associated macrophages spatially control CD8<sup>+</sup> T cell function and drive resistance to immunotherapy in non-small-cell lung cancer",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02186-2"
     },
     {
       "title": "RNA methylation sustains inflammatory macrophage states in sepsis",
