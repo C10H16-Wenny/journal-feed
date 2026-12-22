@@ -1,10 +1,58 @@
 {
   "items": [
     {
+      "title": "Job satisfaction trends need a closer look",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04182-w"
+    },
+    {
+      "title": "What is the function of consciousness? The answer could shape AI",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04185-7"
+    },
+    {
+      "title": "Scientific responsibility does not end at publication",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04183-9"
+    },
+    {
+      "title": "Journals mustn’t penalize authors who use AI for language support",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04184-8"
+    },
+    {
+      "title": "Fixing a hole in vertebrate evolution",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04097-6"
+    },
+    {
       "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/s41586-026-11555-8"
+    },
+    {
+      "title": "Rest Ye Merry, Scientists: a song for this year's science news",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04166-w"
+    },
+    {
+      "title": "US NSF pushes for fast-track PhDs for science students",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04133-5"
+    },
+    {
+      "title": "How to spot the career wins sitting in your inbox",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03968-2"
     },
     {
       "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
@@ -13,10 +61,22 @@
       "url": "https://www.nature.com/articles/s41586-026-11551-y"
     },
     {
-      "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
+      "title": "Artificial general intelligence is coming: taming it will require democratic reforms",
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-04045-4"
+    },
+    {
+      "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04177-7"
+    },
+    {
+      "title": "Microbe mug shots: what drawing cartoons taught me about communicating science",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03477-2"
     },
     {
       "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
@@ -59,66 +119,6 @@
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-04162-0"
-    },
-    {
-      "title": "The nostalgia trap",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04091-y"
-    },
-    {
-      "title": "The setbacks that catapulted these 14 scientists to career success",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04073-0"
-    },
-    {
-      "title": "Developing your grant-proposal playbook",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03778-6"
-    },
-    {
-      "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-03912-4"
-    },
-    {
-      "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO<sub>2</sub> in Earth’s atmosphere",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04094-9"
-    },
-    {
-      "title": "Five AI discoveries from the world’s biggest machine-learning conference",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04106-8"
-    },
-    {
-      "title": "Speed up retractions — or slow down publication",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04144-2"
-    },
-    {
-      "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04072-1"
-    },
-    {
-      "title": "Naked mole rats can breathe through their skin",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04132-6"
-    },
-    {
-      "title": "Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04168-8"
     },
     {
       "title": "The Picasso principle for AI-assisted science",
