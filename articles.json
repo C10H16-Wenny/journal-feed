@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "title": "Improving our historical record",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04093-w"
+    },
+    {
+      "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04157-x"
+    },
+    {
+      "title": "PubPeer to pay moderators as numbers of comments climb",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04105-9"
+    },
+    {
+      "title": "Lost in the machine: what AI still can’t translate",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-04021-y"
+    },
+    {
+      "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03321-7"
+    },
+    {
       "title": "Job satisfaction trends need a closer look",
       "journal": "Nature",
       "date": "",
@@ -19,10 +49,22 @@
       "url": "https://www.nature.com/articles/d41586-026-04183-9"
     },
     {
+      "title": "Spider bites in the spotlight",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03729-1"
+    },
+    {
       "title": "Journals mustn’t penalize authors who use AI for language support",
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-04184-8"
+    },
+    {
+      "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+      "journal": "Nature",
+      "date": "",
+      "url": "https://www.nature.com/articles/d41586-026-03980-6"
     },
     {
       "title": "Fixing a hole in vertebrate evolution",
@@ -77,48 +119,6 @@
       "journal": "Nature",
       "date": "",
       "url": "https://www.nature.com/articles/d41586-026-03477-2"
-    },
-    {
-      "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04135-3"
-    },
-    {
-      "title": "100 Years of Attenborough: a festive song by <i>Nature</i>",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04164-y"
-    },
-    {
-      "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41586-026-11216-w"
-    },
-    {
-      "title": "Magical leaves and dug-up poetry: Books in brief",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04046-3"
-    },
-    {
-      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41586-026-11410-w"
-    },
-    {
-      "title": "Briefing Chat: What's in store for AI in 2027?",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04172-y"
-    },
-    {
-      "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
-      "journal": "Nature",
-      "date": "",
-      "url": "https://www.nature.com/articles/d41586-026-04162-0"
     },
     {
       "title": "The Picasso principle for AI-assisted science",
@@ -361,6 +361,18 @@
       "url": "https://www.science.org/doi/abs/10.1126/science.aen4267?af=R"
     },
     {
+      "title": "Author Correction: Aggresome assembly at the centrosome is driven by CP110–CEP97–CEP290 and centriolar satellites",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02188-0"
+    },
+    {
+      "title": "A gatekeeper for RNA silencing",
+      "journal": "Nature Cell Biology",
+      "date": "",
+      "url": "https://www.nature.com/articles/s41556-026-02164-8"
+    },
+    {
       "title": "Author Correction: SAS-6 engineering reveals interdependence between cartwheel and microtubules in determining centriole architecture",
       "journal": "Nature Cell Biology",
       "date": "",
@@ -395,18 +407,6 @@
       "journal": "Nature Cell Biology",
       "date": "",
       "url": "https://www.nature.com/articles/s41556-026-02138-w"
-    },
-    {
-      "title": "Author Correction: Migrasome formation is mediated by assembly of micron-scale tetraspanin macrodomains",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02160-y"
-    },
-    {
-      "title": "Author Correction: Recognition of RNA <i>N</i><sup>6</sup>-methyladenosine by IGF2BP proteins enhances mRNA stability and translation",
-      "journal": "Nature Cell Biology",
-      "date": "",
-      "url": "https://www.nature.com/articles/s41556-026-02173-7"
     },
     {
       "title": "RNA methylation sustains inflammatory macrophage states in sepsis",
@@ -496,121 +496,121 @@
       "title": "In This Issue",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/iti5026123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/iti5126123?af=R"
     },
     {
-      "title": "Science diplomacy games help researchers prepare for an increasingly complex world",
+      "title": "Combinatorial small matrix path integral: Exciton–vibration dynamics with thousands of coupled molecular units",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2641327123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2637488123?af=R"
     },
     {
-      "title": "Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry",
+      "title": "Cooperate-stay, defect-tolerate: Evolutionary robustness in repeated games on networks",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2600085123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2621837123?af=R"
     },
     {
-      "title": "Real-time embodied inference in social interaction supports early word learning",
+      "title": "Innate immune components as key determinants of parasite resistance in honey bees (Apis mellifera)",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2625301123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2637573123?af=R"
     },
     {
-      "title": "Extrasynaptic GABAergic inhibition scales with extracellular space volume",
+      "title": "AI makes persuasion easier. Researchers must acknowledge and confront the risks",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2600875123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2633062123?af=R"
     },
     {
-      "title": "Profile of Francis Halzen: 2026 Nobel laureate in Physics",
+      "title": "A catalyst for 50 y of research on clathrin-coated vesicles",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2637349123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2633880123?af=R"
     },
     {
-      "title": "The unpoppable bubble: Suppressing drainage-induced rupture through vibration",
+      "title": "Strong yet hidden changes in riverine floods across the globe",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2615690123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2627100123?af=R"
     },
     {
-      "title": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+      "title": "Metabolic profiling identifies earliest known incense use in a monumental Neolithic stone structure in Arabia",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2535035123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2620708123?af=R"
     },
     {
-      "title": "Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s",
+      "title": "Cryptic species in the dinosaur fossil record",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2628017123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2614968123?af=R"
     },
     {
-      "title": "A molecular switch in ORF3a drives the sustained attenuation of post-BA.1 Omicron",
+      "title": "Weaving Indigenous sciences and social–ecological governance through adaptive interscientific networks",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2633046123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2620391123?af=R"
     },
     {
-      "title": "Matrix stiffness directs ER–mitochondria calcium coupling through αTAT1-dependent microtubule acetylation to regulate biomineralization",
+      "title": "Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer’s disease mouse model",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2605810123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2626088123?af=R"
     },
     {
-      "title": "LRP4 and VLDLR are host entry factors for Rift Valley fever virus",
+      "title": "Personalized advice from whole-farm optimization helps smallholders improve profitability and raise income",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2621327123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2616111123?af=R"
     },
     {
-      "title": "Microfluidic probe for drug response analysis in intact patient-derived brain-tumor slices",
+      "title": "A conserved helical filament architecture of DMC1 underlies meiotic recombination",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2625636123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2625530123?af=R"
     },
     {
-      "title": "The deubiquitinase AMSH3 maintains Arabidopsis immune homeostasis by deubiquitinating and stabilizing the MAPK kinase kinase MEKK1",
+      "title": "Confinement-induced transition of cellular aggregates into living capillary bridges",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2614709123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2528039123?af=R"
     },
     {
-      "title": "Insufficient tRNA triggering ribosome-associated quality control causes male sterility in a two-line hybrid rice",
+      "title": "Torque generation mechanism of the proton-motive flagellar motor emerging from molecular dynamics simulation",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2634456123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2618403123?af=R"
     },
     {
-      "title": "Structural basis of multimodal adsorption and infection initiation by Vibrio phage Peru-2",
+      "title": "Pareto fronts reveal constraints on the evolution of ecological niches",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2620378123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2607212123?af=R"
     },
     {
-      "title": "Agency boosts sensitivity to social interactions through active information seeking",
+      "title": "Task goals configure the neural encoding of action selection in the caudal prefrontal cortex",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2538054123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2622878123?af=R"
     },
     {
-      "title": "Private value of mangrove coastal protection benefits",
+      "title": "Field-induced first-order transitions and phase coexistence in the Kitaev quantum spin liquid candidate BaCo2(AsO4)2",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2611407123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2624244123?af=R"
     },
     {
-      "title": "Systematic evaluation of nation-state propaganda in LLM outputs",
+      "title": "Evolutionary emergence and turnover of the sex-determining locus",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2617315123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2635232123?af=R"
     },
     {
-      "title": "Community participation mitigates the negative impact of smartphone adoption on older adults’ subjective well-being",
+      "title": "North American forest dieback simulated in response to mid-Holocene spring and summer drying",
       "journal": "PNAS",
       "date": "",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2612796123?af=R"
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2616010123?af=R"
     },
     {
       "title": "RBM33 reshapes leukemic chromatin through enhancer RNA demethylation",
